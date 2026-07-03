@@ -1,0 +1,144 @@
+.experience-section {
+    width: 100%;
+    background-color: var(--bg-main);
+    padding: 60px 40px;
+}
+
+.experience-header {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 40px;
+}
+
+.experience-label {
+    font-family: var(--font-one);
+    font-size: 0.75rem;
+    color: var(--bg-fou);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+.experience-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.experience-card {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 32px;
+    padding: 32px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background-color: rgba(255, 255, 255, 0.02);
+    transition: background 0.3s, border-color 0.3s;
+}
+
+.experience-card:hover {
+    background-color: rgba(255, 255, 255, 0.04);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.exp-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.exp-index {
+    font-family: var(--font-one);
+    font-size: 0.75rem;
+    color: var(--bg-fou);
+}
+
+.exp-period {
+    font-family: var(--font-one);
+    font-size: 0.8rem;
+    color: var(--bg-fou);
+    padding: 6px 12px;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    text-align: center;
+    width: fit-content;
+}
+
+.exp-content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.exp-header-text {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.exp-role {
+    font-family: var(--font-two);
+    font-size: 1.3rem;
+    color: #ffffff;
+    font-weight: 400;
+}
+
+.exp-company {
+    font-family: var(--font-one);
+    font-size: 0.85rem;
+    color: var(--bg-fou);
+}
+
+.exp-description {
+    font-family: var(--font-one);
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.75);
+    line-height: 1.6;
+}
+
+.exp-highlights {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 8px;
+    padding-left: 0;
+    list-style: none;
+}
+
+.exp-highlights li {
+    font-family: var(--font-one);
+    font-size: 0.85rem;
+    color: var(--bg-fou);
+    padding-left: 20px;
+    position: relative;
+    line-height: 1.5;
+}
+
+.exp-highlights li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--bg-fou);
+    opacity: 0.5;
+}
+
+@media (max-width: 768px) {
+    .experience-section {
+        padding: 40px 20px;
+    }
+
+    .experience-card {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 24px;
+    }
+
+    .exp-meta {
+        flex-direction: row;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .exp-role {
+        font-size: 1.1rem;
+    }
+}

@@ -1,0 +1,42 @@
+[
+    {
+        "id": 8,
+        "emoji": "https://dl.dropbox.com/scl/fi/u4z9h8v8lagxajmh2qhjj/image.png?rlkey=xaabn5xgmnj5l9hffirhzuyst&st=6076v1qo&dl=0",
+        "name": "Temp Clip",
+        "dis": "A real-time clipboard sharing tool. Create a temporary room, get a 6-digit code, and instantly sync text, links, and code snippets across any device or browser",
+        "demo": "https://tempclipp.vercel.app/",
+        "code": "https://github.com/Amitgajare2/TempClip"
+    },
+    {
+        "id": 7,
+        "emoji": "https://i.ibb.co/sv9W8vX3/Screenshot-2026-03-25-210456.png",
+        "name": "Flip Frame",
+        "dis": "Flip Frame is an online tool that lets you paste your HTML, CSS, and JS code and instantly generate a unique live URL that you can share with anyone.",
+        "demo": "https://flip-frame.vercel.app/",
+        "code": "https://github.com/Amitgajare2/Flip-Frame"
+    },
+    {
+        "id": 6,
+        "emoji": "https://camo.githubusercontent.com/e8e476e24dbc4266ed8fcb4ab8470461daf25f603fa79863c6d201535fc7be63/68747470733a2f2f646c2e64726f70626f782e636f6d2f73636c2f66692f33797279383436366b357537386f6b6b64777a76742f73637265656e73686f745f33785f706f7374737061726b5f323032352d30372d32365f30302d34362d35352e6a7065673f726c6b65793d657170723769616231773839367567303074726336666d37372673743d323937796167326826646c3d30",
+        "name": "TinyCompress",
+        "dis": "A free, browser-based image compressor and resizer that processes images locally without uploading to any server. Reduce image file size, change format, and adjust dimensions while maintaining quality.",
+        "demo": "https://tinycompress.blogspot.com/",
+        "code": "https://github.com/Amitgajare2/TinyCompress"
+    },
+    {
+        "id": 4,
+        "emoji": "https://camo.githubusercontent.com/1b070cf6d7277b5511035de5ace2caf2541f5c668db7f55a370322ac3ae9db6b/68747470733a2f2f646c2e64726f70626f782e636f6d2f73636c2f66692f386379346131616f613461677267616861743666352f62616e6e65722e6a7065673f726c6b65793d766c336e3979733071626866753364356f676a78303872707a2673743d3035723677316e7226646c3d30",
+        "name": "IMGenius",
+        "dis": "Discover, copy, and create. Your ultimate hub for free AI image prompts. ",
+        "demo": "https://imgenius.netlify.app/",
+        "code": "https://github.com/Amitgajare2/imgenius"
+    },
+    {
+        "id": 1,
+        "emoji": "./images/passw.png",
+        "name": "Password Manager",
+        "dis": "PassSave a password manager Light weight CLI Based Password Manager To Store Your Important Password.",
+        "demo": "https://www.youtube.com/watch?v=GrRd92RnB7c",
+        "code": "https://github.com/Amitgajare2/PasswordManager"
+    }
+]

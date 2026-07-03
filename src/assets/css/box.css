@@ -1,0 +1,140 @@
+.about-section {
+    width: 100%;
+    background-color: var(--bg-main);
+    padding: 60px 40px;
+}
+
+.about-header {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 40px;
+}
+
+.about-label {
+    font-family: var(--font-one);
+    font-size: 0.75rem;
+    color: var(--bg-fou);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+.about-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 60px;
+    border-top: 1px solid var(--line);
+    padding-top: 40px;
+}
+
+.about-orbit {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.about-bio {
+    font-family: var(--font-one);
+    font-size: 1.15rem;
+    color: #ffffff;
+    line-height: 1.7;
+}
+
+.about-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-tag {
+    font-family: var(--font-one);
+    font-size: 0.75rem;
+    color: var(--bg-fou);
+    border: 1px solid var(--line);
+    padding: 5px 14px;
+    border-radius: 20px;
+    letter-spacing: 0.05em;
+    transition: color 0.2s, border-color 0.2s;
+}
+
+.skill-tag:hover {
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+.about-available {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-one);
+    font-size: 0.8rem;
+    color: var(--bg-fou);
+}
+
+.available-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #4ade80;
+    box-shadow: 0 0 6px #4ade80;
+    flex-shrink: 0;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50%       { opacity: 0.4; }
+}
+
+@media (max-width: 768px) {
+    .about-section {
+        padding: 40px 20px;
+    }
+
+    .about-body {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .about-bio {
+        font-size: 0.95rem;
+    }
+
+    .github-graph {
+        width: 100%;
+    }
+}
+
+.about-graph {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.graph-label {
+    font-family: var(--font-one);
+    font-size: 0.75rem;
+    color: var(--bg-fou);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.github-graph {
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    padding: 16px;
+    background-color: var(--bg-second);
+    display: block;
+    transition: border-color 0.2s;
+}
+
+.github-graph:hover {
+    border-color: #4ade80;
+}

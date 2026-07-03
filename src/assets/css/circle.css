@@ -1,0 +1,138 @@
+.orbit-container {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    margin: 50px auto;
+}
+
+.orbit-path {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    border: 2px dashed #bebebe;
+    border-radius: 50%;
+    left: 50px;
+    top: 50px;
+}
+
+.inner-orbit-path {
+    width: 100px;
+    height: 100px;
+    left: 100px;
+    top: 100px;
+}
+
+.orbit-circle {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    left: 130px;
+    top: 130px;
+}
+
+.outer-circle {
+    animation: orbit 8s linear infinite;
+}
+
+.inner-circle {
+    position: absolute;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    left: 133px;
+    top: 133px;
+    animation: inner-orbit 6s linear infinite;
+}
+
+.inner-circle.one {
+    animation-delay: 0s;
+}
+
+.inner-circle.two {
+    animation-delay: -2s;
+}
+
+.inner-circle.three {
+    animation-delay: -4s;
+}
+
+.html{
+    color: rgb(255, 112, 10);
+}
+
+.css{
+    color: rgb(10, 112, 255);
+}
+
+.js{
+    color: rgb(242, 255, 0);
+}
+
+.react{
+    color: rgb(3, 171, 255);
+}
+
+.node{
+    color: rgb(0, 255, 0);
+}
+
+.python{
+    color: rgb(51, 116, 195);
+}
+
+.cpp{
+  color: rgb(255, 1, 238);
+}
+
+.vscode{
+    color: rgb(90, 96, 255);
+}
+
+.hash{
+    color: #2600ff;
+}
+
+.git{
+    color: rgb(255, 255, 255);
+}
+
+.blog{
+    color: rgb(255, 140, 0);
+}
+
+@keyframes orbit {
+    from {
+        transform: rotate(0deg) translateX(100px) rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg) translateX(100px) rotate(-360deg);
+    }
+}
+
+@keyframes inner-orbit {
+    from {
+        transform: rotate(0deg) translateX(50px) rotate(0deg);
+    }
+
+    to {
+        transform: rotate(-360deg) translateX(50px) rotate(360deg);
+    }
+}
+
+@media (max-width: 768px) {
+    .orbit-container {
+        position: relative;
+        width: 85%;
+        margin: auto;
+        height: 300px;
+        background-color: #000000;
+        /* border: 1px solid #ff0000; */
+    }
+
+}
